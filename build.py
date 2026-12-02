@@ -37,20 +37,25 @@ ul{margin:.4rem 0 0;padding-left:1.2rem}li{margin-bottom:.3rem}
 footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:28px}
 .print-only{display:none}
 @media(max-width:560px){.hero{flex-direction:column;align-items:flex-start}}
+.jh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.per{font-family:var(--mono);font-size:.85em;color:#5b6b7a;white-space:nowrap;text-align:right}
 @media print{
+ .jh{flex-wrap:nowrap}
+ section p,.job li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+ .job li{margin-bottom:2px}
   @page{size:A4;margin:12mm}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  body{background:#fff;font-size:8.5pt;line-height:1.5}
+  body{background:#fff;font-size:8.5pt;line-height:1.42}
   .wrap{max-width:none;padding:0}
-  header{margin-bottom:14px}
+  header{margin-bottom:10px}
   h1{font-size:22pt}
   .hero img{width:100px;height:129px;box-shadow:none}
   .actions,footer{display:none}
   .print-only{display:block}
   .stats{margin:12px 0}
   .stat{padding:8px}.stat b{font-size:16pt}
-  section{padding:12px 16px;margin-bottom:10px;break-inside:avoid}
-  .job{margin-bottom:12px;break-inside:avoid}
+  section{padding:10px 14px;margin-bottom:8px;break-inside:avoid}
+  .job{margin-bottom:9px;break-inside:avoid}
 }
 """
 
@@ -68,7 +73,7 @@ def render(lang):
         f'<div class="stat"><b>{s["value"]}</b><span>{s["label"]}</span></div>' for s in t["stats"]
     )
     jobs = "".join(
-        f'<div class="job"><h3>{j["title"]}</h3><div class="sub">{j["org"]} &middot; {j["period"]}</div>'
+        f'<div class="job"><div class="jh"><h3>{j["title"]}</h3><span class="per">{j["period"]}</span></div><div class="sub">{j["org"]}</div>'
         f'<ul>{"".join(f"<li>{b}</li>" for b in j["bullets"])}</ul></div>'
         for j in t["jobs"]
     )
