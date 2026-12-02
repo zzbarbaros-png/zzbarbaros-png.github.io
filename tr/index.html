@@ -39,7 +39,8 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:28px}
 <div class="meta">Konyaalt&#305;, Antalya, T&uuml;rkiye &middot; <a href="mailto:barbarosnot@gmail.com">barbarosnot@gmail.com</a></div>
 <div class="actions">
 <a class="btn primary" href="../Barbaros_Gokmen_CV.pdf" download>CV'yi &#304;ndir (PDF)</a>
-<a class="btn ghost" href="mailto:barbarosnot@gmail.com">&#304;leti&#351;im</a>
+<a class="btn ghost" href="https://wa.me/905308406310" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn ghost" id="mail" href="mailto:barbarosnot@gmail.com">E-posta</a>
 <a class="btn ghost" href="../">English</a>
 </div>
 </header>
@@ -93,5 +94,6 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:28px}
 
 <footer>&copy; Barbaros G&ouml;kmen</footer>
 </div>
+<script>document.getElementById('mail').addEventListener('click',function(){try{navigator.clipboard.writeText('barbarosnot@gmail.com');this.textContent='Kopyaland&#305;: barbarosnot@gmail.com'}catch(e){}});</script>
 </body>
 </html>
