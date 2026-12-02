@@ -1,0 +1,125 @@
+"""cv.yaml -> site/ (EN + TR HTML). PDF'ler workflow'da Chrome ile bu sayfalardan uretilir."""
+import pathlib
+import shutil
+
+import yaml
+
+ROOT = pathlib.Path(__file__).parent
+OUT = ROOT / "site"
+cfg = yaml.safe_load((ROOT / "cv.yaml").read_text(encoding="utf-8"))
+P = cfg["person"]
+
+CSS = """
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--muted:#5d6877;--accent:#0b6e8a;--line:#e3e7ec}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Liberation Sans","DejaVu Sans",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+header{margin-bottom:28px}
+.hero{display:flex;gap:24px;align-items:center}
+.hero img{width:140px;height:181px;object-fit:cover;border-radius:14px;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.08)}
+h1{margin:0;font-size:2.2rem;letter-spacing:-.02em}
+.role{color:var(--accent);font-size:1.1rem;font-weight:600;margin:.2rem 0 .6rem}
+.meta{color:var(--muted);font-size:.95rem}
+.actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:26px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center}
+.stat b{display:block;font-size:1.8rem;color:var(--accent)}
+.stat span{font-size:.75rem;letter-spacing:.06em;color:var(--muted)}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:16px}
+h2{margin:0 0 12px;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.job{margin-bottom:20px}.job:last-child{margin-bottom:0}
+.job h3{margin:0;font-size:1.05rem}
+.job .sub{color:var(--muted);font-size:.9rem;margin-bottom:6px}
+ul{margin:.4rem 0 0;padding-left:1.2rem}li{margin-bottom:.3rem}
+footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:28px}
+.print-only{display:none}
+@media(max-width:560px){.hero{flex-direction:column;align-items:flex-start}}
+@media print{
+  @page{size:A4;margin:12mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;font-size:10pt;line-height:1.45}
+  .wrap{max-width:none;padding:0}
+  header{margin-bottom:14px}
+  h1{font-size:22pt}
+  .hero img{width:100px;height:129px;box-shadow:none}
+  .actions,footer{display:none}
+  .print-only{display:block}
+  .stats{margin:12px 0}
+  .stat{padding:8px}.stat b{font-size:15pt}
+  section{padding:12px 16px;margin-bottom:10px;break-inside:avoid}
+  .job{margin-bottom:12px;break-inside:avoid}
+}
+"""
+
+
+def render(lang):
+    t = cfg[lang]
+    is_en = lang == "en"
+    up = "" if is_en else "../"
+    pdf = "Barbaros_Gokmen_CV.pdf" if is_en else "../Barbaros_Gokmen_CV_TR.pdf"
+    other = "tr/" if is_en else "../"
+    stats = "".join(
+        f'<div class="stat"><b>{s["value"]}</b><span>{s["label"]}</span></div>' for s in t["stats"]
+    )
+    jobs = "".join(
+        f'<div class="job"><h3>{j["title"]}</h3><div class="sub">{j["org"]} &middot; {j["period"]}</div>'
+        f'<ul>{"".join(f"<li>{b}</li>" for b in j["bullets"])}</ul></div>'
+        for j in t["jobs"]
+    )
+    edu = "".join(
+        f'<div class="job"><h3>{e["title"]}</h3><div class="sub">{e["sub"]}</div></div>' for e in t["education"]
+    )
+    return f"""<!DOCTYPE html>
+<html lang="{t["lang"]}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{t["page_title"]}</title>
+<meta name="description" content="{t["description"]}">
+<style>{CSS}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<img src="{up}photo.jpg" alt="{P["name"]}" width="140" height="181">
+<div>
+<h1>{P["name"]}</h1>
+<div class="role">{t["role"]}</div>
+<div class="meta">{t["location"]} &middot; <a href="mailto:{P["email"]}">{P["email"]}</a></div>
+<div class="meta print-only">{P["phone"]} &middot; {P["linkedin"]}</div>
+<div class="actions">
+<a class="btn primary" href="{pdf}" download>{t["pdf_label"]}</a>
+<a class="btn ghost" href="https://wa.me/{P["whatsapp"]}" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn ghost" id="mail" href="mailto:{P["email"]}">{t["mail_label"]}</a>
+<a class="btn ghost" href="{P["linkedin"]}" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn ghost" href="{other}">{t["other_lang_label"]}</a>
+</div>
+</div>
+</header>
+<div class="stats">{stats}</div>
+<section><h2>{t["summary_title"]}</h2><p>{t["summary"]}</p></section>
+<section><h2>{t["experience_title"]}</h2>{jobs}</section>
+<section><h2>{t["education_title"]}</h2>{edu}</section>
+<footer>&copy; {P["name"]}</footer>
+</div>
+<script>document.getElementById('mail').addEventListener('click',function(){{try{{navigator.clipboard.writeText('{P["email"]}');this.textContent='{t["copied_label"]}'}}catch(e){{}}}});</script>
+</body>
+</html>
+"""
+
+
+def main():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    (OUT / "tr").mkdir(parents=True)
+    (OUT / "index.html").write_text(render("en"), encoding="utf-8")
+    (OUT / "tr" / "index.html").write_text(render("tr"), encoding="utf-8")
+    shutil.copy(ROOT / "assets" / "photo.jpg", OUT / "photo.jpg")
+    print("site/ hazir:", sorted(str(p.relative_to(OUT)) for p in OUT.rglob("*") if p.is_file()))
+
+
+if __name__ == "__main__":
+    main()
