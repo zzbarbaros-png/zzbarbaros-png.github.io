@@ -10,28 +10,28 @@ cfg = yaml.safe_load((ROOT / "cv.yaml").read_text(encoding="utf-8"))
 P = cfg["person"]
 
 CSS = """
-:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--muted:#5d6877;--accent:#0b6e8a;--line:#e3e7ec}
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--muted:#5d6877;--accent:#0b6e8a;--line:#e3e7ec;--display:"Geist Pixel",Georgia,serif;--mono:"DM Mono",ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Liberation Sans","DejaVu Sans",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+body{margin:0;font-family:var(--mono);font-size:15px;background:var(--bg);color:var(--ink);line-height:1.7}
 .wrap{max-width:860px;margin:0 auto;padding:40px 20px 64px}
 header{margin-bottom:28px}
 .hero{display:flex;gap:24px;align-items:center}
 .hero img{width:140px;height:181px;object-fit:cover;border-radius:14px;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.08)}
-h1{margin:0;font-size:2.2rem;letter-spacing:-.02em}
-.role{color:var(--accent);font-size:1.1rem;font-weight:600;margin:.2rem 0 .6rem}
+h1{margin:0;font-family:var(--display);font-weight:400;font-size:2.4rem;line-height:1.15;letter-spacing:0}
+.role{color:var(--accent);font-size:1rem;font-weight:500;margin:.2rem 0 .6rem}
 .meta{color:var(--muted);font-size:.95rem}
 .actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
-.btn{display:inline-block;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:500;font-size:.88rem}
 .btn.primary{background:var(--accent);color:#fff}
 .btn.ghost{border:1px solid var(--line);color:var(--ink);background:var(--card)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:26px 0}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center}
-.stat b{display:block;font-size:1.8rem;color:var(--accent)}
-.stat span{font-size:.75rem;letter-spacing:.06em;color:var(--muted)}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:2rem;color:var(--accent)}
+.stat span{font-size:.68rem;letter-spacing:.06em;color:var(--muted)}
 section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:16px}
-h2{margin:0 0 12px;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h2{margin:0 0 12px;font-weight:500;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .job{margin-bottom:20px}.job:last-child{margin-bottom:0}
-.job h3{margin:0;font-size:1.05rem}
+.job h3{margin:0;font-size:1rem;font-weight:500}
 .job .sub{color:var(--muted);font-size:.9rem;margin-bottom:6px}
 ul{margin:.4rem 0 0;padding-left:1.2rem}li{margin-bottom:.3rem}
 footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:28px}
@@ -40,7 +40,7 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:28px}
 @media print{
   @page{size:A4;margin:12mm}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  body{background:#fff;font-size:10pt;line-height:1.45}
+  body{background:#fff;font-size:8.5pt;line-height:1.5}
   .wrap{max-width:none;padding:0}
   header{margin-bottom:14px}
   h1{font-size:22pt}
@@ -48,11 +48,14 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:28px}
   .actions,footer{display:none}
   .print-only{display:block}
   .stats{margin:12px 0}
-  .stat{padding:8px}.stat b{font-size:15pt}
+  .stat{padding:8px}.stat b{font-size:16pt}
   section{padding:12px 16px;margin-bottom:10px;break-inside:avoid}
   .job{margin-bottom:12px;break-inside:avoid}
 }
 """
+
+
+FONT_CSS = (ROOT / "assets" / "fonts" / "fonts.css").read_text(encoding="utf-8")
 
 
 def render(lang):
@@ -79,7 +82,7 @@ def render(lang):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t["page_title"]}</title>
 <meta name="description" content="{t["description"]}">
-<style>{CSS}</style>
+<style>{FONT_CSS.replace("__UP__", up)}{CSS}</style>
 </head>
 <body>
 <div class="wrap">
@@ -118,6 +121,7 @@ def main():
     (OUT / "index.html").write_text(render("en"), encoding="utf-8")
     (OUT / "tr" / "index.html").write_text(render("tr"), encoding="utf-8")
     shutil.copy(ROOT / "assets" / "photo.jpg", OUT / "photo.jpg")
+    shutil.copytree(ROOT / "assets" / "fonts", OUT / "fonts", ignore=shutil.ignore_patterns("fonts.css"))
     print("site/ hazir:", sorted(str(p.relative_to(OUT)) for p in OUT.rglob("*") if p.is_file()))
 
 
