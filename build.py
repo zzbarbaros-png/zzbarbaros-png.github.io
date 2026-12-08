@@ -29,6 +29,9 @@ h1{margin:0;font-family:var(--display);font-weight:400;font-size:39.3px;line-hei
 .stat b{display:block;font-family:var(--display);font-weight:400;font-size:24.3px;color:var(--accent)}
 .stat span{font-size:11.8px;letter-spacing:.06em;color:var(--muted)}
 section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.profile-notes{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:12px}
+.profile-notes section p{margin:0}
+@media(max-width:560px){.profile-notes{grid-template-columns:1fr;gap:0}}
 h2{margin:0 0 12px;font-weight:500;font-size:11.8px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .job{margin-bottom:20px}.job:last-child{margin-bottom:0}
 .job h3{margin:0;font-size:19.1px;font-weight:500}
@@ -55,7 +58,10 @@ footer{color:var(--muted);font-size:11.8px;text-align:center;margin-top:28px}
   .print-only{display:block}
   .stats{margin:12px 0}
   .stat{padding:8px}.stat b{font-size:13.75pt}
-  section{padding:10px 14px;margin-bottom:8px;break-inside:avoid}
+  section{padding:8px 14px;margin-bottom:7px;break-inside:avoid}
+  section h2{margin-bottom:6px}
+  section p{margin:0}
+  .profile-notes{grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:8px;break-inside:avoid}
   .job{margin-bottom:9px;break-inside:avoid}
 }
 """
@@ -110,6 +116,10 @@ def render(lang):
 </header>
 <div class="stats">{stats}</div>
 <section><h2>{t["summary_title"]}</h2><p>{t["summary"]}</p></section>
+<div class="profile-notes">
+<section><h2>{t["open_to_title"]}</h2><p>{t["open_to"]}</p></section>
+<section><h2>{t["languages_title"]}</h2><p>{t["languages"]}</p></section>
+</div>
 <section><h2>{t["experience_title"]}</h2>{jobs}</section>
 <section><h2>{t["education_title"]}</h2>{edu}</section>
 <footer>&copy; {P["name"]}</footer>

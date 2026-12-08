@@ -9,9 +9,9 @@ person:
 
 en:
   lang: "en"
-  page_title: "Barbaros G&ouml;kmen &ndash; Operations &amp; Office Manager"
+  page_title: "Barbaros G&ouml;kmen &ndash; Tourism Operations Leader &amp; Consultant"
   description: "Barbaros G&ouml;kmen &ndash; tourism operations leader with nearly three decades of experience, based in Antalya, T&uuml;rkiye."
-  role: "Operations &amp; Office Manager &middot; Hard-Working Laborer"
+  role: "Tourism Operations Leader &amp; Consultant"
   location: "Konyaalt&#305;, Antalya, T&uuml;rkiye"
   other_lang_label: "T&uuml;rk&ccedil;e"
   pdf_label: "Download CV (PDF)"
@@ -20,6 +20,10 @@ en:
   summary_title: "Professional Summary"
   experience_title: "Work Experience"
   education_title: "Education"
+  open_to_title: "Open to"
+  open_to: "Incoming / DMC Operations Management, Tour Operator Coordination, and Tourism Operations Consulting."
+  languages_title: "Languages"
+  languages: "Turkish, English"
   summary: "Results-driven tourism operations leader with nearly three decades of experience, from airport guide to area manager. Built and led high-performing teams, negotiated supplier contracts, and delivered consistent guest satisfaction for top UK, European, Russian, Baltic and Balkan tour operators."
   stats:
     - {value: "30+", label: "YEARS IN TOURISM"}
@@ -47,14 +51,14 @@ en:
       bullets:
         - "Delivered punctual airport-hotel transfers, excursions and shuttles for Dutch and German operators, building a hands-on foundation in guest service and problem-solving."
   education:
-    - {title: "Tourism Management / Travel Agencies &amp; Hotel Management", sub: "1993 &ndash; 1997"}
+    - {title: "Abant İzzet Baysal University", sub: "Tourism Management / Travel Agencies &amp; Hotel Management &middot; 1993 &ndash; 1997"}
     - {title: "TED Karab&uuml;k College", sub: "English-medium education &middot; 1985 &ndash; 1992"}
 
 tr:
   lang: "tr"
-  page_title: "Barbaros G&ouml;kmen &ndash; Operasyon ve Ofis M&uuml;d&uuml;r&uuml;"
+  page_title: "Barbaros G&ouml;kmen &ndash; Turizm Operasyon Lideri ve Danışmanı"
   description: "Barbaros G&ouml;kmen &ndash; yakla&#351;&#305;k otuz y&#305;ll&#305;k deneyime sahip turizm operasyon lideri, Antalya."
-  role: "Operasyon ve Ofis M&uuml;d&uuml;r&uuml; &middot; &Ccedil;al&#305;&#351;an Emek&ccedil;i"
+  role: "Turizm Operasyon Lideri ve Danışmanı"
   location: "Konyaalt&#305;, Antalya, T&uuml;rkiye"
   other_lang_label: "English"
   pdf_label: "CV'yi &#304;ndir (PDF)"
@@ -63,6 +67,10 @@ tr:
   summary_title: "Profesyonel &Ouml;zet"
   experience_title: "&#304;&#351; Deneyimi"
   education_title: "E&#287;itim"
+  open_to_title: "Değerlendirdiğim Roller"
+  open_to: "Incoming / DMC Operasyon Yönetimi, Tur Operatörü Koordinasyonu ve Turizm Operasyon Danışmanlığı."
+  languages_title: "Diller"
+  languages: "Türkçe, İngilizce"
   summary: "Yakla&#351;&#305;k otuz y&#305;ll&#305;k deneyime sahip, sonu&ccedil; odakl&#305; turizm operasyon lideri; havaliman&#305; rehberli&#287;inden b&ouml;lge m&uuml;d&uuml;rl&uuml;&#287;&uuml;ne y&uuml;seldi. Y&uuml;ksek performansl&#305; ekipler kurdu ve y&ouml;netti, tedarik&ccedil;i s&ouml;zle&#351;meleri m&uuml;zakere etti; Birle&#351;ik Krall&#305;k, Avrupa, Rusya, Baltik ve Balkan &uuml;lkelerinin &ouml;nde gelen tur operat&ouml;rleri i&ccedil;in tutarl&#305; misafir memnuniyeti sa&#287;lad&#305;."
   stats:
     - {value: "30+", label: "YIL TUR&#304;ZM DENEY&#304;M&#304;"}
@@ -90,5 +98,5 @@ tr:
       bullets:
         - "Hollandal&#305; ve Alman operat&ouml;rler i&ccedil;in zaman&#305;nda havaliman&#305;&ndash;otel transferleri, geziler ve servisler y&uuml;r&uuml;tt&uuml;; misafir hizmeti ve problem &ccedil;&ouml;zmede sa&#287;lam bir temel olu&#351;turdu."
   education:
-    - {title: "Turizm &#304;&#351;letmecili&#287;i / Seyahat Acentecili&#287;i ve Otel &#304;&#351;letmecili&#287;i", sub: "1993 &ndash; 1997"}
+    - {title: "Abant İzzet Baysal Üniversitesi", sub: "Turizm &#304;&#351;letmecili&#287;i / Seyahat Acentecili&#287;i ve Otel &#304;&#351;letmecili&#287;i &middot; 1993 &ndash; 1997"}
     - {title: "TED Karab&uuml;k Koleji", sub: "&#304;ngilizce e&#287;itim &middot; 1985 &ndash; 1992"}
