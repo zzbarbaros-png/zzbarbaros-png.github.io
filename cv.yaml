@@ -9,9 +9,15 @@ person:
 
 en:
   lang: "en"
-  page_title: "Barbaros G&ouml;kmen &ndash; Operations &amp; Office Manager"
-  description: "Barbaros G&ouml;kmen &ndash; tourism operations leader with nearly three decades of experience, based in Antalya, T&uuml;rkiye."
-  role: "Operations &amp; Office Manager &middot; Hard-Working Laborer"
+  page_title: "Barbaros G&ouml;kmen &ndash; Tourism Operations Leader &amp; Consultant"
+  description: "Barbaros G&ouml;kmen &ndash; tourism operations leader and consultant with nearly three decades of experience, based in Antalya, T&uuml;rkiye. Open to operations leadership and consulting roles in incoming tourism."
+  role: "Operations &amp; Office Manager &middot; Tourism Operations Leader &amp; Consultant"
+  open_to: "Open to operations leadership and consulting roles in incoming tourism. Based in Antalya, T&uuml;rkiye. On-site or hybrid. Reach out by"
+  open_mail_cta: "email"
+  open_cta_mid: "or on"
+  open_li_cta: "LinkedIn"
+  languages_title: "Languages"
+  languages: "English (professional working proficiency), Turkish (native)."
   location: "Konyaalt&#305;, Antalya, T&uuml;rkiye"
   other_lang_label: "T&uuml;rk&ccedil;e"
   pdf_label: "Download CV (PDF)"
@@ -47,14 +53,20 @@ en:
       bullets:
         - "Delivered punctual airport-hotel transfers, excursions and shuttles for Dutch and German operators, building a hands-on foundation in guest service and problem-solving."
   education:
-    - {title: "Tourism Management / Travel Agencies &amp; Hotel Management", sub: "1993 &ndash; 1997"}
+    - {title: "Bolu Abant &#304;zzet Baysal University", sub: "Bachelor's degree, Tourism and Travel Services Management &middot; 1993&nbsp;&ndash;&nbsp;1997"}
     - {title: "TED Karab&uuml;k College", sub: "English-medium education &middot; 1985 &ndash; 1992"}
 
 tr:
   lang: "tr"
-  page_title: "Barbaros G&ouml;kmen &ndash; Operasyon ve Ofis M&uuml;d&uuml;r&uuml;"
-  description: "Barbaros G&ouml;kmen &ndash; yakla&#351;&#305;k otuz y&#305;ll&#305;k deneyime sahip turizm operasyon lideri, Antalya."
-  role: "Operasyon ve Ofis M&uuml;d&uuml;r&uuml; &middot; &Ccedil;al&#305;&#351;an Emek&ccedil;i"
+  page_title: "Barbaros G&ouml;kmen &ndash; Turizm Operasyon Lideri ve Dan&#305;&#351;man"
+  description: "Barbaros G&ouml;kmen &ndash; yakla&#351;&#305;k otuz y&#305;ll&#305;k deneyime sahip turizm operasyon lideri ve dan&#305;&#351;man&#305;, Antalya. Incoming turizmde operasyon liderli&#287;i ve dan&#305;&#351;manl&#305;k rollerine a&ccedil;&#305;k."
+  role: "Operasyon ve Ofis M&uuml;d&uuml;r&uuml; &middot; Turizm Operasyon Lideri ve Dan&#305;&#351;man"
+  open_to: "Incoming turizmde operasyon liderli&#287;i ve dan&#305;&#351;manl&#305;k rollerine a&ccedil;&#305;k. Antalya, T&uuml;rkiye'de yerle&#351;ik. Yerinde veya hibrit. &#304;leti&#351;im:"
+  open_mail_cta: "e-posta"
+  open_cta_mid: "veya"
+  open_li_cta: "LinkedIn"
+  languages_title: "Diller"
+  languages: "&#304;ngilizce (profesyonel &ccedil;al&#305;&#351;ma yeterlili&#287;i), T&uuml;rk&ccedil;e (ana dil)."
   location: "Konyaalt&#305;, Antalya, T&uuml;rkiye"
   other_lang_label: "English"
   pdf_label: "CV'yi &#304;ndir (PDF)"
@@ -90,5 +102,5 @@ tr:
       bullets:
         - "Hollandal&#305; ve Alman operat&ouml;rler i&ccedil;in zaman&#305;nda havaliman&#305;&ndash;otel transferleri, geziler ve servisler y&uuml;r&uuml;tt&uuml;; misafir hizmeti ve problem &ccedil;&ouml;zmede sa&#287;lam bir temel olu&#351;turdu."
   education:
-    - {title: "Turizm &#304;&#351;letmecili&#287;i / Seyahat Acentecili&#287;i ve Otel &#304;&#351;letmecili&#287;i", sub: "1993 &ndash; 1997"}
+    - {title: "Bolu Abant &#304;zzet Baysal &Uuml;niversitesi", sub: "Lisans derecesi, Turizm ve Seyahat Hizmetleri Y&ouml;netimi &middot; 1993&nbsp;&ndash;&nbsp;1997"}
     - {title: "TED Karab&uuml;k Koleji", sub: "&#304;ngilizce e&#287;itim &middot; 1985 &ndash; 1992"}

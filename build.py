@@ -18,7 +18,9 @@ header{margin-bottom:28px}
 .hero{display:flex;gap:24px;align-items:center}
 .hero img{width:140px;height:181px;object-fit:cover;border-radius:14px;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.08)}
 h1{margin:0;font-family:var(--display);font-weight:400;font-size:39.3px;line-height:1.15;letter-spacing:0}
-.role{color:var(--accent);font-size:15px;font-weight:500;margin:.2rem 0 .6rem}
+.role{color:var(--accent);font-size:15px;font-weight:500;margin:.2rem 0 .2rem}
+.open{margin:0 0 .55rem}
+.open a{color:var(--accent);font-weight:500}
 .meta{color:var(--muted);font-size:15px}
 .actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
 .btn{display:inline-block;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:500;font-size:11.8px}
@@ -46,7 +48,8 @@ footer{color:var(--muted);font-size:11.8px;text-align:center;margin-top:28px}
   @page{size:A4;margin:12mm}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   body{background:#fff;font-size:8.5pt;line-height:1.5}
-   .role,.meta,.job .sub{font-size:8.5pt} .job h3{font-size:10.8pt} .per,h2,.stat span{font-size:6.7pt}
+   .role,.open,.meta,.job .sub{font-size:8.5pt} .job h3{font-size:10.8pt} .per,h2,.stat span{font-size:6.7pt}
+  .open{margin:0 0 3px}
   .wrap{max-width:none;padding:0}
   header{margin-bottom:10px}
   h1{font-size:22.25pt}
@@ -81,6 +84,15 @@ def render(lang):
     edu = "".join(
         f'<div class="job"><h3>{e["title"]}</h3><div class="sub">{e["sub"]}</div></div>' for e in t["education"]
     )
+    open_line = (
+        f'<p class="open">{t["open_to"]} '
+        f'<a href="mailto:{P["email"]}">{t["open_mail_cta"]}</a> '
+        f'{t["open_cta_mid"]} '
+        f'<a href="{P["linkedin"]}" target="_blank" rel="noopener">{t["open_li_cta"]}</a>.</p>'
+    )
+    languages = (
+        f'<section><h2>{t["languages_title"]}</h2><p>{t["languages"]}</p></section>'
+    )
     return f"""<!DOCTYPE html>
 <html lang="{t["lang"]}">
 <head>
@@ -88,6 +100,8 @@ def render(lang):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t["page_title"]}</title>
 <meta name="description" content="{t["description"]}">
+<meta property="og:title" content="{t["page_title"]}">
+<meta property="og:description" content="{t["description"]}">
 <style>{FONT_CSS.replace("__UP__", up)}{CSS}</style>
 </head>
 <body>
@@ -97,6 +111,7 @@ def render(lang):
 <div>
 <h1>{P["name"]}</h1>
 <div class="role">{t["role"]}</div>
+{open_line}
 <div class="meta">{t["location"]} &middot; <a href="mailto:{P["email"]}">{P["email"]}</a></div>
 <div class="meta print-only">{P["phone"]} &middot; {P["linkedin"]}</div>
 <div class="actions">
@@ -112,6 +127,7 @@ def render(lang):
 <section><h2>{t["summary_title"]}</h2><p>{t["summary"]}</p></section>
 <section><h2>{t["experience_title"]}</h2>{jobs}</section>
 <section><h2>{t["education_title"]}</h2>{edu}</section>
+{languages}
 <footer>&copy; {P["name"]}</footer>
 </div>
 <script>document.getElementById('mail').addEventListener('click',function(){{try{{navigator.clipboard.writeText('{P["email"]}');this.textContent='{t["copied_label"]}'}}catch(e){{}}}});</script>
