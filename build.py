@@ -45,6 +45,7 @@ footer{color:var(--muted);font-size:11.8px;text-align:center;margin-top:28px}
 @media print{
  .jh{flex-wrap:nowrap}
  section p,.job li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+ .profile-notes section p{text-align:left}
  .job li{margin-bottom:2px}
   @page{size:A4;margin:12mm}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -74,6 +75,7 @@ def render(lang):
     t = cfg[lang]
     is_en = lang == "en"
     up = "" if is_en else "../"
+    page_url = "https://zzbarbaros-png.github.io/" if is_en else "https://zzbarbaros-png.github.io/tr/"
     pdf = "Barbaros_Gokmen_CV.pdf" if is_en else "../Barbaros_Gokmen_CV_TR.pdf"
     other = "tr/" if is_en else "../"
     stats = "".join(
@@ -94,6 +96,13 @@ def render(lang):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t["page_title"]}</title>
 <meta name="description" content="{t["description"]}">
+<link rel="canonical" href="{page_url}">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{t["page_title"]}">
+<meta property="og:description" content="{t["description"]}">
+<meta property="og:url" content="{page_url}">
+<meta property="og:image" content="https://zzbarbaros-png.github.io/photo.jpg">
+<meta name="twitter:card" content="summary">
 <style>{FONT_CSS.replace("__UP__", up)}{CSS}</style>
 </head>
 <body>

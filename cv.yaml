@@ -10,7 +10,7 @@ person:
 en:
   lang: "en"
   page_title: "Barbaros G&ouml;kmen &ndash; Tourism Operations Leader &amp; Consultant"
-  description: "Barbaros G&ouml;kmen &ndash; tourism operations leader with nearly three decades of experience, based in Antalya, T&uuml;rkiye."
+  description: "Barbaros G&ouml;kmen &ndash; Tourism operations leader with 30+ years of experience in incoming, transfer, and hotel operations in Antalya, T&uuml;rkiye."
   role: "Tourism Operations Leader &amp; Consultant"
   location: "Konyaalt&#305;, Antalya, T&uuml;rkiye"
   other_lang_label: "T&uuml;rk&ccedil;e"
@@ -21,44 +21,44 @@ en:
   experience_title: "Work Experience"
   education_title: "Education"
   open_to_title: "Open to"
-  open_to: "Incoming / DMC Operations Management, Tour Operator Coordination, and Tourism Operations Consulting."
+  open_to: "Incoming / DMC Operations Management, Supplier Contracting, Tour Operator Coordination, and Tourism Operations Consulting."
   languages_title: "Languages"
-  languages: "Turkish, English"
-  summary: "Results-driven tourism operations leader with nearly three decades of experience, from airport guide to area manager. Built and led high-performing teams, negotiated supplier contracts, and delivered consistent guest satisfaction for top UK, European, Russian, Baltic and Balkan tour operators."
+  languages: "Turkish (Native), English (Advanced)"
+  summary: "Results-driven tourism operations leader with 30+ years of experience in incoming tourism&mdash;including 24 years managing regional operations and offices for an A-group travel agency in Antalya and Alanya. Built and led ~50-person teams, negotiated supplier contracts, and delivered consistent guest satisfaction for leading Russian, UK, European, Balkan, and Baltic tour operators. Proficient in Sejour agency software and modern AI/GEO workflows."
   stats:
     - {value: "30+", label: "YEARS IN TOURISM"}
     - {value: "~50", label: "PEOPLE MANAGED"}
-    - {value: "20+", label: "YEARS AS MANAGER"}
+    - {value: "25+", label: "YEARS AS MANAGER"}
     - {value: "15+", label: "INT'L TOUR OPERATORS"}
   jobs:
-    - title: "Area Operation &amp; Office Manager"
-      org: "Mina Travel &ndash; Alanya &amp; Antalya"
+    - title: "Regional Operations &amp; Office Manager"
+      org: "Mina Travel &ndash; Antalya &amp; Alanya"
       period: "Feb 2002 &ndash; Sep 2026"
       bullets:
-        - "Led office and operations of an A-group agency serving major operators: Natalie Tours, Cosmos/Monarch, TIP Travel, Alexandria Travel, Aurora Tours, Novaturas, Golden Tours, Jumbo, Urbis."
-        - "Coordinated end-to-end service delivery with a team of ~50, ensuring consistent quality and high guest satisfaction."
-        - "Negotiated supplier agreements, balancing quality and cost-effectiveness."
-        - "Built, mentored and retained a loyal team; key liaison between operators, suppliers and departments."
-    - title: "Alanya Operation Supervisor"
-      org: "STG International &ndash; Antalya"
+        - "Led Antalya and Alanya office administration and incoming operations for an A-group travel agency serving Natalie Tours, Cosmos/Monarch Holidays, TIP Travel, Alexandria Travel, Aurora Tours, Novaturas, Golden Tours, Jumbo Online, and Urbis Online."
+        - "Directed a team of ~50 across airport, transfer, hotel, and excursion operations, maintaining consistent service quality and high guest satisfaction."
+        - "Negotiated long-term hotel, transport, and excursion supplier contracts with a strong quality&ndash;cost balance; managed daily workflows on Sejour Incoming Agency Software."
+        - "Served as key liaison between international tour operators, local suppliers, and internal teams, standardizing processes and resolving high-season operational risks."
+    - title: "Alanya Operations Chief / Office Manager"
+      org: "StG International &ndash; Antalya"
       period: "Mar 1997 &ndash; Jan 2002"
       bullets:
-        - "Ran Alanya operations for British operators Thomas Cook, JMC, Cosmos, Jewel In The Crown and Dutch Sudtours, leading a team of 10."
-        - "Rose through sales, guiding, operations and reservations to office manager (final 2 years)."
-    - title: "Airport Staff / Easy Guide"
-      org: "GTI Kayi Group &ndash; Side &amp; Antalya"
+        - "Managed Alanya office operations for leading British tour operators (Thomas Cook, JMC, Cosmos Holidays, Jewel In The Crown) and Dutch operator Sudtours, leading a team of 10."
+        - "Progressed through sales, guiding, operations, and reservations to serve as Office Manager for the final 2 years."
+    - title: "Airport Operations Staff / Tour Guide"
+      org: "Kay&#305; Group &ndash; GTI &ndash; Side &amp; Antalya"
       period: "Mar 1995 &ndash; Jan 1997"
       bullets:
-        - "Delivered punctual airport-hotel transfers, excursions and shuttles for Dutch and German operators, building a hands-on foundation in guest service and problem-solving."
+        - "Delivered punctual airport&ndash;hotel transfers, excursions, and shuttles for Dutch and German tour operators, building a strong field foundation in guest service and logistics."
   education:
-    - {title: "Abant İzzet Baysal University", sub: "Tourism Management / Travel Agencies &amp; Hotel Management &middot; 1993 &ndash; 1997"}
-    - {title: "TED Karab&uuml;k College", sub: "English-medium education &middot; 1985 &ndash; 1992"}
+    - {title: "Bolu Abant &#304;zzet Baysal University", sub: "Bachelor&rsquo;s Degree, Tourism &amp; Travel Services Management &middot; 1993 &ndash; 1997"}
+    - {title: "TED Karab&uuml;k College", sub: "Anatolian High School (English-medium) &middot; 1985 &ndash; 1992"}
 
 tr:
   lang: "tr"
-  page_title: "Barbaros G&ouml;kmen &ndash; Turizm Operasyon Lideri ve Danışmanı"
-  description: "Barbaros G&ouml;kmen &ndash; yakla&#351;&#305;k otuz y&#305;ll&#305;k deneyime sahip turizm operasyon lideri, Antalya."
-  role: "Turizm Operasyon Lideri ve Danışmanı"
+  page_title: "Barbaros G&ouml;kmen &ndash; Turizm Operasyon Lideri ve Dan&#305;&#351;man&#305;"
+  description: "Barbaros G&ouml;kmen &ndash; Antalya'da 30+ y&#305;ll&#305;k deneyime sahip turizm operasyon lideri ve dan&#305;&#351;man&#305;."
+  role: "Turizm Operasyon Lideri ve Dan&#305;&#351;man&#305;"
   location: "Konyaalt&#305;, Antalya, T&uuml;rkiye"
   other_lang_label: "English"
   pdf_label: "CV'yi &#304;ndir (PDF)"
@@ -67,36 +67,36 @@ tr:
   summary_title: "Profesyonel &Ouml;zet"
   experience_title: "&#304;&#351; Deneyimi"
   education_title: "E&#287;itim"
-  open_to_title: "Değerlendirdiğim Roller"
-  open_to: "Incoming / DMC Operasyon Yönetimi, Tur Operatörü Koordinasyonu ve Turizm Operasyon Danışmanlığı."
+  open_to_title: "De&#287;erlendirdi&#287;im Roller"
+  open_to: "Incoming / DMC Operasyon Y&ouml;netimi, Tedarik&ccedil;i S&ouml;zle&#351;meleri, Tur Operat&ouml;r&uuml; Koordinasyonu ve Turizm Operasyon Dan&#305;&#351;manl&#305;&#287;&#305;."
   languages_title: "Diller"
-  languages: "Türkçe, İngilizce"
-  summary: "Yakla&#351;&#305;k otuz y&#305;ll&#305;k deneyime sahip, sonu&ccedil; odakl&#305; turizm operasyon lideri; havaliman&#305; rehberli&#287;inden b&ouml;lge m&uuml;d&uuml;rl&uuml;&#287;&uuml;ne y&uuml;seldi. Y&uuml;ksek performansl&#305; ekipler kurdu ve y&ouml;netti, tedarik&ccedil;i s&ouml;zle&#351;meleri m&uuml;zakere etti; Birle&#351;ik Krall&#305;k, Avrupa, Rusya, Baltik ve Balkan &uuml;lkelerinin &ouml;nde gelen tur operat&ouml;rleri i&ccedil;in tutarl&#305; misafir memnuniyeti sa&#287;lad&#305;."
+  languages: "T&uuml;rk&ccedil;e (Ana dil), &#304;ngilizce (&#304;leri)"
+  summary: "30+ y&#305;ll&#305;k turizm operasyon deneyimimle rehberlikten b&ouml;lge m&uuml;d&uuml;rl&uuml;&#287;&uuml;ne y&uuml;kseldim; son 24 y&#305;l&#305;n&#305; Antalya ve Alanya'da A grubu acentede y&ouml;netici olarak tamamlad&#305;m. Rusya, &#304;ngiltere, Avrupa, Balkanlar ve Balt&#305;k operat&ouml;rleri i&ccedil;in ~50 ki&#351;ilik ekip y&ouml;nettim; Sejour ve turizmde yapay zek&acirc;/GEO yakla&#351;&#305;mlar&#305;na h&acirc;kimim."
   stats:
     - {value: "30+", label: "YIL TUR&#304;ZM DENEY&#304;M&#304;"}
     - {value: "~50", label: "Y&Ouml;NET&#304;LEN K&#304;&#350;&#304;"}
-    - {value: "20+", label: "YIL Y&Ouml;NET&#304;C&#304;L&#304;K"}
+    - {value: "25+", label: "YIL Y&Ouml;NET&#304;C&#304;L&#304;K"}
     - {value: "15+", label: "ULUSLARARASI TUR OPERAT&Ouml;R&Uuml;"}
   jobs:
     - title: "B&ouml;lge Operasyon ve Ofis M&uuml;d&uuml;r&uuml;"
-      org: "Mina Travel &ndash; Alanya ve Antalya"
+      org: "Mina Travel &ndash; Antalya ve Alanya"
       period: "&#350;ub 2002 &ndash; Eyl 2026"
       bullets:
-        - "A grubu bir acentenin ofis ve operasyonunu y&ouml;netti; Natalie Tours, Cosmos/Monarch, TIP Travel, Alexandria Travel, Aurora Tours, Novaturas, Golden Tours, Jumbo ve Urbis gibi b&uuml;y&uuml;k operat&ouml;rlere hizmet verdi."
-        - "~50 ki&#351;ilik ekiple u&ccedil;tan uca hizmet sunumunu koordine ederek tutarl&#305; kalite ve y&uuml;ksek misafir memnuniyeti sa&#287;lad&#305;."
-        - "Kalite ve maliyet dengesini g&ouml;zeterek tedarik&ccedil;i anla&#351;malar&#305; m&uuml;zakere etti."
-        - "Sadakat ve g&uuml;vene dayal&#305; bir ekip kurdu, geli&#351;tirdi ve elde tuttu; operat&ouml;rler, tedarik&ccedil;iler ve departmanlar aras&#305;nda ana ba&#287;lant&#305; noktas&#305; oldu."
-    - title: "Alanya Operasyon S&uuml;perviz&ouml;r&uuml;"
-      org: "STG International &ndash; Antalya"
+        - "A grubu acentenin Antalya ve Alanya operasyonlar&#305;n&#305; y&ouml;nettim: Natalie Tours, Cosmos/Monarch Holidays, TIP Travel, Alexandria Travel, Aurora Tours, Novaturas, Golden Tours, Jumbo Online ve Urbis Online."
+        - "Havaliman&#305;, transfer, otel ve tur s&uuml;re&ccedil;lerinde ~50 ki&#351;ilik ekibe liderlik ederek tutarl&#305; hizmet kalitesi ve y&uuml;ksek misafir memnuniyeti sa&#287;lad&#305;m."
+        - "Otel, ula&#351;&#305;m ve tur tedarik&ccedil;ileriyle kalite&ndash;maliyet dengesini koruyan uzun vadeli s&ouml;zle&#351;meler y&uuml;r&uuml;tt&uuml;m; g&uuml;nl&uuml;k ak&#305;&#351;&#305; Sejour Acente Otomasyon Sistemi &uuml;zerinden y&ouml;nettim."
+        - "Operat&ouml;rler, tedarik&ccedil;iler ve i&ccedil; ekipler aras&#305;nda kilit ba&#287;lant&#305; olarak s&uuml;re&ccedil;leri standardize ettim, yo&#287;un sezon krizlerini h&#305;zla &ccedil;&ouml;zd&uuml;m."
+    - title: "Alanya Operasyon &#350;efi / Ofis M&uuml;d&uuml;r&uuml;"
+      org: "StG International &ndash; Antalya"
       period: "Mar 1997 &ndash; Oca 2002"
       bullets:
-        - "Thomas Cook, JMC, Cosmos, Jewel In The Crown ve Hollandal&#305; Sudtours i&ccedil;in Alanya operasyonunu y&ouml;netti; 10 ki&#351;ilik ekibe liderlik etti."
-        - "Sat&#305;&#351;, rehberlik, operasyon ve rezervasyon g&ouml;revlerinden ofis m&uuml;d&uuml;rl&uuml;&#287;&uuml;ne y&uuml;seldi (son 2 y&#305;l)."
-    - title: "Havaliman&#305; Personeli / Easy Guide"
-      org: "GTI Kayi Group &ndash; Side ve Antalya"
+        - "Thomas Cook, JMC, Cosmos Holidays, Jewel In The Crown (&#304;ngiltere) ve Sudtours (Hollanda) operat&ouml;rleri i&ccedil;in Alanya operasyonunu ve 10 ki&#351;ilik ekibi y&ouml;nettim."
+        - "Tur sat&#305;&#351;&#305;, rehberlik, operasyon ve rezervasyon rollerinden ofis m&uuml;d&uuml;rl&uuml;&#287;&uuml;ne y&uuml;kseldim (son 2 y&#305;l)."
+    - title: "Havaliman&#305; Personeli / Rehber"
+      org: "Kay&#305; Group &ndash; GTI &ndash; Side ve Antalya"
       period: "Mar 1995 &ndash; Oca 1997"
       bullets:
-        - "Hollandal&#305; ve Alman operat&ouml;rler i&ccedil;in zaman&#305;nda havaliman&#305;&ndash;otel transferleri, geziler ve servisler y&uuml;r&uuml;tt&uuml;; misafir hizmeti ve problem &ccedil;&ouml;zmede sa&#287;lam bir temel olu&#351;turdu."
+        - "Hollandal&#305; ve Alman operat&ouml;rler i&ccedil;in zaman&#305;nda transfer, tur ve shuttle operasyonlar&#305;n&#305; y&uuml;r&uuml;terek misafir hizmeti ve lojistikte g&uuml;&ccedil;l&uuml; saha temeli olu&#351;turdum."
   education:
-    - {title: "Abant İzzet Baysal Üniversitesi", sub: "Turizm &#304;&#351;letmecili&#287;i / Seyahat Acentecili&#287;i ve Otel &#304;&#351;letmecili&#287;i &middot; 1993 &ndash; 1997"}
-    - {title: "TED Karab&uuml;k Koleji", sub: "&#304;ngilizce e&#287;itim &middot; 1985 &ndash; 1992"}
+    - {title: "Bolu Abant &#304;zzet Baysal &Uuml;niversitesi", sub: "Lisans, Turizm &#304;&#351;letmecili&#287;i / Seyahat Acentecili&#287;i ve Otel &#304;&#351;letmecili&#287;i &middot; 1993 &ndash; 1997"}
+    - {title: "TED Karab&uuml;k Koleji", sub: "Anadolu Lisesi (&#304;ngilizce e&#287;itim) &middot; 1985 &ndash; 1992"}
